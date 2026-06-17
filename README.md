@@ -1,6 +1,3 @@
-# AutoRent_
-Sistem Rental Mobil AutoRent
-
 # AutoRent
 
 ## Deskripsi
